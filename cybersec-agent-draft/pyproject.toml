@@ -1,0 +1,14 @@
+[project]
+name = "cybersec-agent-draft"
+version = "0.1.0"
+description = "A minimal cyber security agent prototype for data, evaluation, and tool-use demos."
+requires-python = ">=3.10"
+dependencies = [
+    "openai-agents>=0.2",
+]
+
+[project.scripts]
+secagent = "secagent.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
